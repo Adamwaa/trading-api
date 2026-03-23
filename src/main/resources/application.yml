@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: trading-system
+
+server:
+  port: 8080
+
+aws:
+  dynamodb:
+    endpoint: ""
+    region: eu-central-1
+    table-name: trading
